@@ -1,0 +1,82 @@
+{
+  "run_id": "2026-12-01T02-13-41-231Z",
+  "verdict": "LIST WITH CONDITIONS",
+  "risk_score": 30,
+  "total_billed_usd": 0.05,
+  "memo_hash": "0xe41f65ef9c682f2d5753fd7d7a3dd8ea94ddc756621aa645f18155296796105a",
+  "signer": "0x625923cEaf7f3297F357d91215B8A2Cb86634D07",
+  "checks": [
+    {
+      "check": "onchain_token",
+      "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "subject": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+      "status": "partial",
+      "miner": "VerifyWire Onchain Metric Verify (id 7375)",
+      "receipt_hash": "0xe36a80c5beac90f113939604ee9b54099b0f832dada1e7706043620e8957e32b",
+      "epoch_id": 91,
+      "amount_uusdc": "10000",
+      "settlement": "epoch",
+      "billed_usd": 0.01
+    },
+    {
+      "check": "onchain_treasury_1",
+      "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "subject": "0x625923cEaf7f3297F357d91215B8A2Cb86634D07",
+      "status": "ok",
+      "miner": "VerifyWire Onchain Metric Verify (id 7375)",
+      "receipt_hash": "0xcea4a78e67c10ef5ed3370b32f23c9af7bfeb66ec965473eb0b5a3f89e1b5f8d",
+      "epoch_id": 91,
+      "amount_uusdc": "10000",
+      "settlement": "epoch",
+      "billed_usd": 0.01
+    },
+    {
+      "check": "sanctions_1",
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "subject": "0x625923cEaf7f3297F357d91215B8A2Cb86634D07",
+      "status": "partial",
+      "miner": "OpenSanctions EU FSF Index (id 78001)",
+      "receipt_hash": "0xce168b2b9a6da79732c3121f7ec5ca2a0eb85cba8001315b92a33d8a7a6ed13d",
+      "epoch_id": 91,
+      "amount_uusdc": "10000",
+      "settlement": "epoch",
+      "billed_usd": 0.01
+    },
+    {
+      "check": "social_bot",
+      "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+      "subject": "elonmusk",
+      "status": "partial",
+      "miner": "TxLens (id 9002)",
+      "receipt_hash": "0xec0825b65bd14d553efefe1583b81abf5658cb940f63c2ff2bbd02a9344cddbf",
+      "epoch_id": 91,
+      "amount_uusdc": "10000",
+      "settlement": "epoch",
+      "billed_usd": 0.01
+    },
+    {
+      "check": "code_review",
+      "intent": "CODE_REVIEW_GENERAL",
+      "subject": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+      "status": "ok",
+      "miner": "TxLens (id 9002)",
+      "receipt_hash": "0x68322c0b28fe2db59e159af40ad0a37b608df81741e4b3e06177f6080cf665d0",
+      "epoch_id": 91,
+      "amount_uusdc": "10000",
+      "settlement": "epoch",
+      "billed_usd": 0.01
+    },
+    {
+      "check": "contract_audit",
+      "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+      "subject": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+      "status": "partial",
+      "miner": "openai (id openai)",
+      "receipt_hash": null,
+      "epoch_id": null,
+      "amount_uusdc": null,
+      "settlement": null,
+      "billed_usd": 0.26
+    }
+  ]
+}

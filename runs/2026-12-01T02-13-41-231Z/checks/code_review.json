@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"answer\": {\n    \"verdict\": \"Request changes\",\n    \"findings\": [\n      \"Missing `onlyOwner` modifier\",\n      \"No `transfer` event\",\n      \"No `mint` event\",\n      \"No protection against overflows/underflows\",\n      \"No `owner` initialization\",\n      \"No `receive` or `fallback` functions\",\n      \"Public `balances` mapping\",\n      \"No `approve`/`allowance` mechanism\",\n      \"No `decimals`, `name`, `symbol`\",\n      \"No `nonReentrant` guard\"\n    ],\n    \"summary\": \"Request changes.\"\n  },\n  \"intent\": \"CODE_REVIEW_GENERAL\",\n  \"miner\": \"TxLens (id 9002)\",\n  \"result_shape\": \"intent\",\n  \"field_status\": {\n    \"verdict\": \"ok\",\n    \"findings\": \"ok\",\n    \"summary\": \"ok\"\n  },\n  \"cost_usd\": 0.01,\n  \"payment\": {\n    \"rail\": \"escrow\",\n    \"billed_usd\": 0.01,\n    \"authorized_usd\": 0.26,\n    \"receipt\": {\n      \"receipt_hash\": \"0x68322c0b28fe2db59e159af40ad0a37b608df81741e4b3e06177f6080cf665d0\",\n      \"rail\": \"escrow\",\n      \"payer\": \"0x625923ceaf7f3297f357d91215b8a2cb86634d07\",\n      \"miner\": \"6121\",\n      \"intent\": \"CODE_REVIEW_GENERAL\",\n      \"amount_uusdc\": \"10000\",\n      \"epoch_id\": 91,\n      \"settlement\": \"epoch\",\n      \"chain\": \"telegraph\",\n      \"timestamp\": 1796091420\n    }\n  }\n}"
+    }
+  ]
+}

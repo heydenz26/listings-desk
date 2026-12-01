@@ -1,0 +1,247 @@
+{
+  "memo_version": 1,
+  "run_id": "2026-12-01T02-13-41-231Z",
+  "generated_at": "2026-12-01T02:17:07.269Z",
+  "app": "Listings Desk (Telegraph Hackathon Season II, Apps & Agents, Mission 01 Exchange)",
+  "network": "telegraph-testnet (Ethereum Sepolia escrow, chain 11155111)",
+  "input": {
+    "token": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+    "treasuries": [
+      "0x625923cEaf7f3297F357d91215B8A2Cb86634D07"
+    ],
+    "handle": "elonmusk",
+    "repo": null,
+    "screen_names": [],
+    "network": "telegraph-testnet (Ethereum Sepolia escrow, chain 11155111)",
+    "cap_usd": 2.5,
+    "desk_wallet": "0x625923cEaf7f3297F357d91215B8A2Cb86634D07"
+  },
+  "verdict": "LIST WITH CONDITIONS",
+  "risk_score": 30,
+  "scoring_notes": [
+    "onchain_token: partial on-chain answer (+5)",
+    "sanctions_1: partial sanctions answer (+5)",
+    "social_bot: no bot_score returned (+10 uncertainty)",
+    "code_review: negative review verdict (+10)"
+  ],
+  "checks": [
+    {
+      "id": "onchain_token",
+      "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "subject": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+      "status": "partial",
+      "reason": null,
+      "quality": null,
+      "provenance": null,
+      "miner": "VerifyWire Onchain Metric Verify (id 7375)",
+      "billed_usd": 0.01,
+      "answer": {
+        "balance_gwei": 0,
+        "address": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+        "block": "26532195",
+        "chain": "ethereum",
+        "tx_count": null
+      },
+      "warnings": [
+        "The response does not include: Transactions the address has sent up to that block (its nonce)",
+        "Sources returned conflicting information for: chain",
+        "Sources returned conflicting information for: confidence",
+        "Sources returned conflicting information for: status",
+        "Sources returned conflicting information for: summary"
+      ],
+      "receipt_hash": "0xe36a80c5beac90f113939604ee9b54099b0f832dada1e7706043620e8957e32b",
+      "epoch_id": 91
+    },
+    {
+      "id": "onchain_treasury_1",
+      "intent": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "subject": "0x625923cEaf7f3297F357d91215B8A2Cb86634D07",
+      "status": "ok",
+      "reason": null,
+      "quality": null,
+      "provenance": null,
+      "miner": "VerifyWire Onchain Metric Verify (id 7375)",
+      "billed_usd": 0.01,
+      "answer": {
+        "balance_gwei": 0,
+        "address": "0x625923cEaf7f3297F357d91215B8A2Cb86634D07",
+        "block": "26532195",
+        "chain": "ethereum",
+        "tx_count": 0
+      },
+      "warnings": [
+        "Sources returned conflicting information for: chain",
+        "Sources returned conflicting information for: confidence",
+        "Sources returned conflicting information for: status",
+        "Sources returned conflicting information for: summary"
+      ],
+      "receipt_hash": "0xcea4a78e67c10ef5ed3370b32f23c9af7bfeb66ec965473eb0b5a3f89e1b5f8d",
+      "epoch_id": 91
+    },
+    {
+      "id": "sanctions_1",
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "subject": "0x625923cEaf7f3297F357d91215B8A2Cb86634D07",
+      "status": "partial",
+      "reason": null,
+      "quality": null,
+      "provenance": null,
+      "miner": "OpenSanctions EU FSF Index (id 78001)",
+      "billed_usd": 0.01,
+      "answer": {
+        "name": "eu_fsf",
+        "matched": false,
+        "matches": null,
+        "lists": [
+          "OFAC SDN (2026-11-23)",
+          "US Consolidated Screening List (2026-11-30)",
+          "UK Sanctions List (2026-11-26)",
+          "EU Financial Sanctions (2026-11-27)",
+          "UN Security Council Consolidated List (2026-11-29)"
+        ],
+        "match_score": 0
+      },
+      "warnings": [
+        "Sources returned conflicting information for: lists ([OFAC SDN (2026-11-23) US Consolidated Screening List (2026-11-30) UK Sanctions List (2026-11-26) EU Financial Sanctions (2026-11-27) UN Security Council Consolidated List (2026-11-29)], [OFAC SDN OFAC Consolidated UN Security Council Chainalysis sanctions oracle], [US OFAC SDN and non-SDN Consolidated lists (published 2026-11-09) UN Security Council Consolidated List (published 2026-11-12) EU Consolidated Financial Sanctions List (published 2026-10-23) UK Sanctions List (published 2026-11-10)])",
+        "Sources returned conflicting information for: name (eu_fsf, 0x625923cEaf7f3297F357d91215B8A2Cb86634D07, 0x625923ceaf7f3297f357d91215b8a2cb86634d07)",
+        "The response does not include: Matching sanctions-list entries",
+        "Sources returned conflicting information for: name",
+        "Sources returned conflicting information for: description",
+        "Sources returned conflicting information for: url",
+        "Sources returned conflicting information for: checksum",
+        "Sources returned conflicting information for: mime_type",
+        "Sources returned conflicting information for: mime_type_label",
+        "Sources returned conflicting information for: path",
+        "Sources returned conflicting information for: title",
+        "Some additional information was omitted from this response."
+      ],
+      "receipt_hash": "0xce168b2b9a6da79732c3121f7ec5ca2a0eb85cba8001315b92a33d8a7a6ed13d",
+      "epoch_id": 91
+    },
+    {
+      "id": "social_bot",
+      "intent": "SOCIAL_BOT_DETECTION_GENERAL",
+      "subject": "elonmusk",
+      "status": "partial",
+      "reason": null,
+      "quality": null,
+      "provenance": null,
+      "miner": "TxLens (id 9002)",
+      "billed_usd": 0.01,
+      "answer": {
+        "account": "elonmusk",
+        "verdict": "likely_human",
+        "bot_score": null,
+        "signals": [
+          "likely_human - the single word \"elonmusk\" suggests a personal interest or reference rather than the repetitive, patterned content typical of bots."
+        ]
+      },
+      "warnings": [
+        "Sources returned conflicting information for: verdict (likely_human, inconclusive)",
+        "The response does not include: Bot likelihood score from 0 to 1",
+        "Sources returned conflicting information for: answer"
+      ],
+      "receipt_hash": "0xec0825b65bd14d553efefe1583b81abf5658cb940f63c2ff2bbd02a9344cddbf",
+      "epoch_id": 91
+    },
+    {
+      "id": "code_review",
+      "intent": "CODE_REVIEW_GENERAL",
+      "subject": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+      "status": "ok",
+      "reason": null,
+      "quality": null,
+      "provenance": "SAMPLE SNIPPET (token source not publicly fetchable — labeled sample, not the candidate's code)",
+      "miner": "TxLens (id 9002)",
+      "billed_usd": 0.01,
+      "answer": {
+        "verdict": "Request changes",
+        "findings": [
+          "Missing `onlyOwner` modifier",
+          "No `transfer` event",
+          "No `mint` event",
+          "No protection against overflows/underflows",
+          "No `owner` initialization",
+          "No `receive` or `fallback` functions",
+          "Public `balances` mapping",
+          "No `approve`/`allowance` mechanism",
+          "No `decimals`, `name`, `symbol`",
+          "No `nonReentrant` guard"
+        ],
+        "summary": "Request changes."
+      },
+      "warnings": [],
+      "receipt_hash": "0x68322c0b28fe2db59e159af40ad0a37b608df81741e4b3e06177f6080cf665d0",
+      "epoch_id": 91
+    },
+    {
+      "id": "contract_audit",
+      "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+      "subject": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+      "status": "partial",
+      "reason": null,
+      "quality": "WEAK — general-model fallback answer, no typed miner fields; not scored",
+      "provenance": null,
+      "miner": "openai (id openai)",
+      "billed_usd": 0.26,
+      "answer": "I am sorry, but I cannot audit smart contracts in real-time. My capabilities do not include live interaction with blockchain networks or the execution of code on them. Therefore, I cannot directly analyze the smart contract at the provided address for reentrancy, access-control, or integer-overflow issues.\n\nTo get an audit, you would need to use specialized blockchain security auditing tools and services. These tools can analyze the contract's bytecode and source code (if available) to identify potential vulnerabilities.",
+      "warnings": [
+        "no miner could answer this, so it was answered by a general model"
+      ],
+      "receipt_hash": null,
+      "epoch_id": null
+    }
+  ],
+  "cost_line": "5 paid requests · total $0.0500 · 5 receipts · +1 unreceipted authorization(s) disclosed in the memo (not counted)",
+  "total_billed_usd": 0.05,
+  "unreceipted_authorizations": [
+    {
+      "check": "contract_audit",
+      "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+      "billed_usd": 0.26,
+      "authorized_usd": 0.26,
+      "note": "no miner receipt issued for this request (general-model fallback path); excluded from the paid-request total"
+    }
+  ],
+  "receipts": [
+    {
+      "check": "onchain_token",
+      "receipt_hash": "0xe36a80c5beac90f113939604ee9b54099b0f832dada1e7706043620e8957e32b",
+      "epoch_id": 91,
+      "miner_id": "4435",
+      "amount_uusdc": "10000"
+    },
+    {
+      "check": "onchain_treasury_1",
+      "receipt_hash": "0xcea4a78e67c10ef5ed3370b32f23c9af7bfeb66ec965473eb0b5a3f89e1b5f8d",
+      "epoch_id": 91,
+      "miner_id": "4435",
+      "amount_uusdc": "10000"
+    },
+    {
+      "check": "sanctions_1",
+      "receipt_hash": "0xce168b2b9a6da79732c3121f7ec5ca2a0eb85cba8001315b92a33d8a7a6ed13d",
+      "epoch_id": 91,
+      "miner_id": "3828",
+      "amount_uusdc": "10000"
+    },
+    {
+      "check": "social_bot",
+      "receipt_hash": "0xec0825b65bd14d553efefe1583b81abf5658cb940f63c2ff2bbd02a9344cddbf",
+      "epoch_id": 91,
+      "miner_id": "6121",
+      "amount_uusdc": "10000"
+    },
+    {
+      "check": "code_review",
+      "receipt_hash": "0x68322c0b28fe2db59e159af40ad0a37b608df81741e4b3e06177f6080cf665d0",
+      "epoch_id": 91,
+      "miner_id": "6121",
+      "amount_uusdc": "10000"
+    }
+  ],
+  "memo_hash": "0xe41f65ef9c682f2d5753fd7d7a3dd8ea94ddc756621aa645f18155296796105a",
+  "signature": "0x6961ea934b6f46f6d70958fc7d2b38a17d7b399dac7fe9bf4df4940ed83cb4d8460fd8e89f37eee85c713a2c7a5cc696fe2ccaae9ac93b7e32435bb1871c379f1b",
+  "signer": "0x625923cEaf7f3297F357d91215B8A2Cb86634D07",
+  "signature_scheme": "personal_sign(keccak256(canonical memo JSON))"
+}

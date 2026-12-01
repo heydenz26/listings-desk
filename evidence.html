@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Listings Desk — Evidence</title>
+<style>body{font-family:system-ui,sans-serif;margin:2rem;max-width:1100px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.4rem .6rem;font-size:.85rem;word-break:break-all}code{background:#f2f2f2;padding:.1rem .3rem}</style>
+</head><body>
+<h1>Listings Desk — run evidence</h1>
+<p>Run <code>2026-12-01T02-13-41-231Z</code> · Verdict <strong>LIST WITH CONDITIONS</strong> · Risk 30/100 · 5 paid requests · total $0.0500 · 5 receipts · +1 unreceipted authorization(s) disclosed in the memo (not counted)</p>
+<p>Network: telegraph-testnet (Ethereum Sepolia escrow, chain 11155111). Every row below is one paid Telegraph request; the receipt hash is the
+node-issued receipt for that purchase, settled against the desk's escrow in the stated epoch.
+Raw responses are in <code>runs/2026-12-01T02-13-41-231Z/checks/</code>; the signed memo is <code>runs/2026-12-01T02-13-41-231Z/memo.json</code>.</p>
+<table><thead><tr><th>Check</th><th>Intent</th><th>Status</th><th>Miner</th><th>Receipt hash</th><th>Epoch</th><th>Billed</th></tr></thead>
+<tbody><tr><td>onchain_token</td><td>ONCHAIN_METRIC_VERIFY_GENERAL</td><td>partial</td><td>VerifyWire Onchain Metric Verify (id 7375)</td><td>0xe36a80c5beac90f113939604ee9b54099b0f832dada1e7706043620e8957e32b</td><td>91</td><td>$0.0100</td></tr>
+<tr><td>onchain_treasury_1</td><td>ONCHAIN_METRIC_VERIFY_GENERAL</td><td>ok</td><td>VerifyWire Onchain Metric Verify (id 7375)</td><td>0xcea4a78e67c10ef5ed3370b32f23c9af7bfeb66ec965473eb0b5a3f89e1b5f8d</td><td>91</td><td>$0.0100</td></tr>
+<tr><td>sanctions_1</td><td>SANCTIONS_SCREENING_MATCH_GENERAL</td><td>partial</td><td>OpenSanctions EU FSF Index (id 78001)</td><td>0xce168b2b9a6da79732c3121f7ec5ca2a0eb85cba8001315b92a33d8a7a6ed13d</td><td>91</td><td>$0.0100</td></tr>
+<tr><td>social_bot</td><td>SOCIAL_BOT_DETECTION_GENERAL</td><td>partial</td><td>TxLens (id 9002)</td><td>0xec0825b65bd14d553efefe1583b81abf5658cb940f63c2ff2bbd02a9344cddbf</td><td>91</td><td>$0.0100</td></tr>
+<tr><td>code_review</td><td>CODE_REVIEW_GENERAL</td><td>ok</td><td>TxLens (id 9002)</td><td>0x68322c0b28fe2db59e159af40ad0a37b608df81741e4b3e06177f6080cf665d0</td><td>91</td><td>$0.0100</td></tr>
+<tr><td>contract_audit</td><td>SMART_CONTRACT_AUDIT_GENERAL</td><td>partial</td><td>openai (id openai)</td><td>—</td><td>—</td><td>$0.2600</td></tr></tbody></table>
+<p>Memo hash (keccak256): <code>0xe41f65ef9c682f2d5753fd7d7a3dd8ea94ddc756621aa645f18155296796105a</code><br>
+Signer: <code>0x625923cEaf7f3297F357d91215B8A2Cb86634D07</code><br>
+Signature: <code>0x6961ea934b6f46f6d70958fc7d2b38a17d7b399dac7fe9bf4df4940ed83cb4d8460fd8e89f37eee85c713a2c7a5cc696fe2ccaae9ac93b7e32435bb1871c379f1b</code></p>
+<p>Verify: <code>node src/desk.cjs verify runs/2026-12-01T02-13-41-231Z</code> recomputes the memo hash and recovers the signer from the signature.</p>
+</body></html>

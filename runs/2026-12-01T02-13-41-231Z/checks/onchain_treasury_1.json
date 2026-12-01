@@ -1,0 +1,8 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"answer\": {\n    \"balance_gwei\": 0,\n    \"address\": \"0x625923cEaf7f3297F357d91215B8A2Cb86634D07\",\n    \"block\": \"26532195\",\n    \"chain\": \"ethereum\",\n    \"tx_count\": 0\n  },\n  \"intent\": \"ONCHAIN_METRIC_VERIFY_GENERAL\",\n  \"miner\": \"VerifyWire Onchain Metric Verify (id 7375)\",\n  \"result_shape\": \"intent\",\n  \"field_status\": {\n    \"balance_gwei\": \"ok\",\n    \"address\": \"ok\",\n    \"block\": \"ok\",\n    \"chain\": \"ok\",\n    \"tx_count\": \"ok\"\n  },\n  \"cost_usd\": 0.01,\n  \"payment\": {\n    \"rail\": \"escrow\",\n    \"billed_usd\": 0.01,\n    \"authorized_usd\": 0.26,\n    \"receipt\": {\n      \"receipt_hash\": \"0xcea4a78e67c10ef5ed3370b32f23c9af7bfeb66ec965473eb0b5a3f89e1b5f8d\",\n      \"rail\": \"escrow\",\n      \"payer\": \"0x625923ceaf7f3297f357d91215b8a2cb86634d07\",\n      \"miner\": \"4435\",\n      \"intent\": \"ONCHAIN_METRIC_VERIFY_GENERAL\",\n      \"amount_uusdc\": \"10000\",\n      \"epoch_id\": 91,\n      \"settlement\": \"epoch\",\n      \"chain\": \"telegraph\",\n      \"timestamp\": 1796091329\n    }\n  },\n  \"warnings\": [\n    \"Sources returned conflicting information for: chain\",\n    \"Sources returned conflicting information for: confidence\",\n    \"Sources returned conflicting information for: status\",\n    \"Sources returned conflicting information for: summary\"\n  ]\n}"
+    }
+  ]
+}

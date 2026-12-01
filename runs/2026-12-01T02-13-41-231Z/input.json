@@ -1,0 +1,12 @@
+{
+  "token": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+  "treasuries": [
+    "0x625923cEaf7f3297F357d91215B8A2Cb86634D07"
+  ],
+  "handle": "elonmusk",
+  "repo": null,
+  "screen_names": [],
+  "network": "telegraph-testnet (Ethereum Sepolia escrow, chain 11155111)",
+  "cap_usd": 2.5,
+  "desk_wallet": "0x625923cEaf7f3297F357d91215B8A2Cb86634D07"
+}
